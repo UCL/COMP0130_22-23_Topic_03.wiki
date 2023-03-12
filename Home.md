@@ -80,9 +80,9 @@ In this case, the file will have the name:
 
 ### Install prerequisites
 
-First install homebrew by following the instructions on the [Home Brew Homepage](https://brew.sh/).
+You first need to install the xcode command line tools and homebrew. The instructions [here](https://www.freecodecamp.org/news/install-xcode-command-line-tools/) provide a simple overview how to do this.
 
-Run:
+Once installed, run:
 
 `./Scripts/install_mac_dependencies.bash`
 
