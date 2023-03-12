@@ -76,10 +76,35 @@ In this case, the file will have the name:
 
 `./Install/bin/mono_tum_d`
 
+## Mac (Intel and Apple Silicon)
 
+### Install prerequisites
 
+First install homebrew by following the instructions on the [Home Brew Homepage](https://brew.sh/).
 
+Run:
 
+`./Scripts/install_mac_dependencies.bash`
+
+This will install the missing dependencies.
+
+### Build instructions
+
+Run
+
+`./Build.bash`
+
+This will build the code in the `Source/ThirdParty subdirectory`, followed by the main ORB-SLAM2 code. If it is built successfully, you should see the program:
+
+`./Install/bin/mono_tum`
+
+You can build a debug version using:
+
+`./Build.bash Debug`
+
+In this case, the file will have the name:
+
+`./Install/bin/mono_tum_d`
 
 
 
