@@ -106,6 +106,36 @@ In this case, the file will have the name:
 
 `./Install/bin/mono_tum_d`
 
+## Windows (Native)
+
+The Windows installation is a bit more awkward because Windows doesn't have a standard place to put build products, so we have to use a package manager. The manager we use is vcpkg.
+
+### Install prerequisites
+
+You first need to install [git](https://git-scm.com/downloads) and [Visual Studio](https://visualstudio.microsoft.com/vs/community/).
+
+Then follow the instructions from [getting started](https://vcpkg.io/en/getting-started.html) page to install vcpkg.
+
+### Build instructions
+
+Set the environment variable `VCPKG_ROOT` to the location where you installed vcpkg. The file `%VCPKG_ROOT%\vcpkg.exe` should exist.
+
+Run
+
+`.\Build.bat`
+
+This will build the code in the `Source/ThirdParty subdirectory`, followed by the main ORB-SLAM2 code. If it is built successfully, you should see the program:
+
+`.\Install\bin\mono_tum.exe`
+
+You can build a debug version using:
+
+`.\Build.bat Debug`
+
+In this case, the file will have the name:
+
+`.\Install\bin\mono_tum_d.exe`
+
 
 
 
