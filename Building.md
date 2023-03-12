@@ -62,7 +62,7 @@ This will install the missing dependencies.
 
 Run
 
-`./Build.bash`
+`./Build.sh`
 
 This will build the code in the `Source/ThirdParty subdirectory`, followed by the main ORB-SLAM2 code. If it is built successfully, you should see the program:
 
@@ -70,7 +70,7 @@ This will build the code in the `Source/ThirdParty subdirectory`, followed by th
 
 You can build a debug version using:
 
-`./Build.bash Debug`
+`./Build.sh Debug`
 
 In this case, the file will have the name:
 
@@ -92,7 +92,7 @@ This will install the missing dependencies.
 
 Run
 
-`./Build.bash`
+`./Build.sh`
 
 This will build the code in the `Source/ThirdParty subdirectory`, followed by the main ORB-SLAM2 code. If it is built successfully, you should see the program:
 
@@ -100,7 +100,7 @@ This will build the code in the `Source/ThirdParty subdirectory`, followed by th
 
 You can build a debug version using:
 
-`./Build.bash Debug`
+`./Build.sh Debug`
 
 In this case, the file will have the name:
 
