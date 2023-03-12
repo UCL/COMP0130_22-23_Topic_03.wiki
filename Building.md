@@ -136,7 +136,8 @@ In this case, the file will have the name:
 
 `.\Install\bin\mono_tum_d.exe`
 
+## Installing data
 
-
+The datasets for ORB-SLAM2 can be found in the ORB-SLAM2 [github pages](https://github.com/raulmur/ORB_SLAM2) under section "4. Monocular Examples"
 
 
