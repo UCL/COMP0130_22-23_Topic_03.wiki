@@ -14,21 +14,24 @@ The data can be downloaded from [here](https://cvg.cit.tum.de/data/datasets/rgbd
 
 KITTI is a widely-used dataset for SLAM in outdoor environments. It was collected at Karlsruhe. More details can be found on the [KITTI website](https://www.cvlibs.net/datasets/kitti/index.php).
 
-The dataset can be obtained from [Visual Odometry / SLAM Evaluation 2012](https://www.cvlibs.net/datasets/kitti/eval_odometry.php). It consists of a series of about 12 sequences (or runs) which were taken in different parts of the city under slightly different conditions. The downloads consist of all the data for a particular type of sensor for all the runs.
+The dataset can be obtained from [Visual Odometry / SLAM Evaluation 2012](https://www.cvlibs.net/datasets/kitti/eval_odometry.php). It consists of a series of about 22 sequences (or runs) which were taken in different parts of the city under slightly different conditions. The downloads consist of all the data for a particular type of sensor for all the runs. 
 
-For mono, only the _grey-scale_ dataset should be downloaded.
+**For mono, only the _grey-scale_ dataset should be downloaded.**
 
-KITTI sequences are numbered 0,...,11. For run `${kitti_sequence}`, ORB-SLAM is invoked using the command line of the form:
+
+
+
+KITTI sequences are numbered 0,...,21. For run `${kitti_sequence}`, ORB-SLAM is invoked using the command line of the form:
 
  `./Install/bin/mono_kitti KITTI${kitti_yaml_code}.yaml ${your_kitti_dataset_folder}/sequences/${kitti_sequence} ${result_file_name}`
 
+
+In the 22 sequences, the first 11 (00-10) has ground truth for comparison. And ORB-SLAM embedded the lens calibration parameters for the first 13 sequences (00-12) in the yaml file it provided.
 The `${kitti_yaml_code}` is determined as follows:
 
 * For KITTI runs `00-02`: `00-02`
 * For KITTI run `03`: `03`
 * For KITTI runs `04-12`: `04-12`
-
-[CHECK INCONSISTENCY WITH SEQUENCE NUMBERING - ON ORB-SLAM2 WEBPAGE; DOWNLOADING DATA BUT WON'T HAVE TIME TO CHECK BEFORE CATCHING TRAIN.]
 
 ## EuRoC Dataset
 
