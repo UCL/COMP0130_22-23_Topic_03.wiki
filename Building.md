@@ -20,7 +20,7 @@ The code is supported on Ubuntu 20 and 22. Ubuntu 18 has not been checked for a 
 
 Run:
 
-`./Scripts/install_ubuntu_dependencies.bash`
+`./Scripts/install_ubuntu_dependencies.sh`
 
 This will install the missing dependencies.
 
@@ -54,7 +54,7 @@ The rest of the instructions are the same as native Linux.
 
 Run:
 
-`./Scripts/install_ubuntu_dependencies.bash`
+`./Scripts/install_ubuntu_dependencies.sh`
 
 This will install the missing dependencies.
 
@@ -84,7 +84,7 @@ You first need to install the xcode command line tools and homebrew. The instruc
 
 Once installed, run:
 
-`./Scripts/install_mac_dependencies.bash`
+`./Scripts/install_mac_dependencies.sh`
 
 This will install the missing dependencies.
 
