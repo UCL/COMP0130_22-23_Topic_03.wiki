@@ -40,6 +40,6 @@ For a Vicon Room-related run  with sequence `${v_sequence}`, the command is:
 
  `./Install/bin/mono_euroc EuRoC.yaml ${your_euroc_folder}/cam0/data Examples/Monocular/EuRoC_TimeStamps/${mh_sequence}.txt`
 
-For a machine hall-related run with sequence `${mh_sequence}`, the command is slightlyd different. `cam0` is replaced by `mav0`. Therefore, the command is:
+For a machine hall-related run with sequence `${mh_sequence}`, the command is slightly different: `cam0` must be replaced by `mav0`. Therefore, the command is:
 
  `./Install/bin/mono_euroc EuRoC.yaml ${your_euroc_folder}/mav0/data Examples/Monocular/EuRoC_TimeStamps/${mh_sequence}.txt`
