@@ -1,4 +1,4 @@
-# About
+## Introduction
 
 This code is a refactoring of the [https://github.com/raulmur/ORB_SLAM2](ORB_SLAM2) repository to make it easier to maintain, install and run across a wide range of platforms for teaching purposes. It uses up-to-date cmake, up-to-date DBoW2 and g2o libraries, supports all static and all dynamic libraries (for debugging) and 2011 era C++ for sleep, threads, namespaces, etc.
 
