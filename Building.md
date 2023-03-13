@@ -108,7 +108,7 @@ In this case, the file will have the name:
 
 ## Windows (Native)
 
-The Windows installation is a bit more awkward because Windows doesn't have a standard place to put build products, so we have to use a package manager. The manager we use is vcpkg.
+The Windows installation is a bit more awkward because Windows doesn't have a standard place to put build products, so we have to use a package manager. The manager we use is [vcpkg](https://vcpkg.io/en/index.html).
 
 ### Install prerequisites
 
