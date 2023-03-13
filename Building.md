@@ -116,6 +116,10 @@ You first need to install [git](https://git-scm.com/downloads) and [Visual Studi
 
 Then follow the instructions from [getting started](https://vcpkg.io/en/getting-started.html) page to install vcpkg.
 
+Once installed, run:
+
+`.\Scripts\install_vcpkg_dependencies.bat`
+
 ### Build instructions
 
 Set the environment variable `VCPKG_ROOT` to the location where you installed vcpkg. The file `%VCPKG_ROOT%\vcpkg.exe` should exist.
