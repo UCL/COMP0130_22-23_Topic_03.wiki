@@ -1,10 +1,10 @@
 ## Introduction
 
-This code is a refactoring of the [https://github.com/raulmur/ORB_SLAM2](ORB_SLAM2) repository to make it easier to maintain, install and run across a wide range of platforms for teaching purposes. It uses up-to-date cmake, up-to-date DBoW2 and g2o libraries, supports all static and all dynamic libraries (for debugging) and 2011 era C++ for sleep, threads, namespaces, etc.
+This code is a refactoring of the [https://github.com/raulmur/ORB_SLAM2](ORB-SLAM2) repository to make it easier to maintain, install and run across a wide range of platforms for teaching purposes. It uses up-to-date cmake, up-to-date DBoW2 and g2o libraries, supports all static and all dynamic libraries (for debugging) and 2011 era C++ for sleep, threads, namespaces, etc.
 
 It has been succesfully built on Ubunutu (18.04 and 20.04), Windows 10 (natively and WSL2), Windows 11 (natively and WSL2), Intel Mac and M1 Mac.
 
-## Difference on execution against original ORB_SLAM2:
+## User-visible changes from the original ORB-SLAM2:
 
 1.  All executables are installed in `./Install/bin` and the suffix "_d" is used to denote debug builds.
 
