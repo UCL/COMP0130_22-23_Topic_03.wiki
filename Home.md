@@ -4,6 +4,8 @@ The main pages are:
 
 * [[About]]
 
-* [[Building]]
+* [[Building]] ORB-SLAM2
+
+* [[Installing EVO]] (error comparison tool)
 
 * [[Running Mono]]
